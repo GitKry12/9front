@@ -4,7 +4,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Course Catalog · Мои курсы",
-  description: "Каталог курсов и учебный план студента. Лабораторная 8.",
+  description: "Каталог курсов и учебный план студента. Лабораторная 9.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
@@ -20,11 +20,12 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <nav aria-label="Основная навигация">
             <Link href="/courses" prefetch={false}>Каталог</Link>
             <Link href="/my-courses" prefetch={false}>Мои курсы</Link>
+            <Link href="/account" prefetch={false}>Кабинет</Link>
           </nav>
           <span className="semester">Advanced Web Technologies</span>
         </header>
         {children}
-        <footer className="site-footer"><span>Course Catalog</span><span>Лабораторная 08 · REST & GraphQL</span></footer>
+        <footer className="site-footer"><span>Course Catalog</span><span>Лабораторная 09 · Доступ</span></footer>
       </body>
     </html>
   );
